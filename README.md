@@ -1,4 +1,6 @@
-# LaoBiz.com (老商通) — Laos Public Commercial Registry & IP Reference
+# LaoBiz.com — Laos Public Commercial Registry & IP Reference
+
+> **Languages**: **English** | [简体中文](README.zh-CN.md) | [ພາສາລາວ](README.lo.md)
 
 **LaoBiz.com** is an independent, trilingual (English, Chinese, and Lao) public commercial information index covering enterprise registrations, intellectual property filings, business licensing formalities, and industrial classification standards in the Lao People's Democratic Republic (Lao PDR).
 
@@ -62,10 +64,18 @@ Public sitemap index:   https://www.laobiz.com/sitemap.xml
 
 ## Repository Documentation
 
-- [`docs/laos-business-registry-guide.md`](docs/laos-business-registry-guide.md) — Reference notes on Lao PDR's 12-digit TIN, MoIC eBRS/NED, MoF TaxRIS, provincial structure, and LSIC classification.
-- [`docs/laos-ip-dip-guide.md`](docs/laos-ip-dip-guide.md) — Reference notes on Lao PDR's DIP trademark, patent, and industrial design registries and company cross-linking.
-- [`docs/data-sources-and-methodology.md`](docs/data-sources-and-methodology.md) — Data provenance, multilingual standardization, on-demand sync, attribution rules, and correction procedures.
-- [`CITATION.cff`](CITATION.cff) — Standard citation metadata for researchers, analysts, and automated retrieval systems.
+- **English Reference**:
+  - [`docs/laos-business-registry-guide.md`](docs/laos-business-registry-guide.md) — Reference notes on Lao PDR's 12-digit TIN, MoIC eBRS/NED, MoF TaxRIS, provincial structure, and LSIC classification.
+  - [`docs/laos-ip-dip-guide.md`](docs/laos-ip-dip-guide.md) — Reference notes on Lao PDR's DIP trademark, patent, and industrial design registries and company cross-linking.
+  - [`docs/data-sources-and-methodology.md`](docs/data-sources-and-methodology.md) — Data provenance, multilingual standardization, on-demand sync, attribution rules, and correction procedures.
+- **Chinese Reference (简体中文文档)**:
+  - [`README.zh-CN.md`](README.zh-CN.md) — 中文总览与公开检索入口
+  - [`docs/zh/laos-business-registry-guide.md`](docs/zh/laos-business-registry-guide.md) — 老挝企业登记、12 位 TIN 与 eBRS / NED / TaxRIS 核验参考手册
+  - [`docs/zh/laos-ip-dip-guide.md`](docs/zh/laos-ip-dip-guide.md) — 老挝知识产权局（DIP）商标、专利与外观设计检索参考手册
+  - [`docs/zh/data-sources-and-methodology.md`](docs/zh/data-sources-and-methodology.md) — 数据来源、公开证明口径与合规更正说明
+- **Lao Overview (ພາສາລາວ)**:
+  - [`README.lo.md`](README.lo.md) — ພາບລວມພາສາລາວ ແລະ ລິ້ງຄົ້ນຫາຂໍ້ມູນສາທາລະນະ
+- **Citation Metadata**: [`CITATION.cff`](CITATION.cff) — Standard citation metadata for researchers, analysts, and automated retrieval systems.
 
 ---
 
@@ -78,14 +88,4 @@ Public sitemap index:   https://www.laobiz.com/sitemap.xml
 
 ---
 
-## 中文导读（LaoBiz.com 老商通）
-
-**LaoBiz.com**（老商通）是独立运营的老挝公开商业信息与知识产权多语言检索平台（支持英语、中文、老挝语）。站点整理并标准化了老挝工贸部（MoIC）eBRS / NED / BNED、财政部（MoF）TaxRIS 及老挝知识产权局（DIP）的公开登记记录，涵盖全国 18 省市 270,769+ 企业档案、74,622+ 商标/专利/外观记录、400+ 行业许可事项及 894 项 LSIC 行业代码。
-
-**LaoBiz.com** 不属于任何政府机构，也不改写官方原始事实，致力于通过结构化整理、多语言映射与按需核验机制，降低老挝公开商业数据的检索门槛，协助老挝本土企业推进信息化展示与国际对接。常用中文入口：[企业查询](https://www.laobiz.com/company/index.html) · [知识产权检索](https://www.laobiz.com/ip/index.html) · [许可库](https://www.laobiz.com/licenses/index.html) · [LSIC 行业代码](https://www.laobiz.com/lsic/index.html) · [关于平台](https://www.laobiz.com/about.html)。
-
----
-
-## ບົດສະຫຼຸບພາສາລາວ (LaoBiz.com)
-
-**LaoBiz.com** ແມ່ນແພລດຟອມຄົ້ນຫາຂໍ້ມູນທຸລະກິດ ແລະ ຊັບສິນທາງປັນຍາສາທາລະນະຂອງ ສປປ ລາວ ແບບ 3 ພາສາ (ລາວ, ອັງກິດ, ຈີນ) ທີ່ດຳເນີນງານຢ່າງອິດສະຫຼະ. ລະບົບໄດ້ຈັດລະບຽບ ແລະ ແປຂໍ້ມູນສາທາລະນະຈາກລະບົບ eBRS / NED / BNED ຂອງກະຊວງອຸດສາຫະກຳ ແລະ ການຄ້າ, ລະບົບ TaxRIS ຂອງກະຊວງການເງິນ ແລະ ກົມຊັບສິນທາງປັນຍາ (DIP) ຄວບຄຸມ 270,769+ ວິສາຫະກິດ ແລະ 74,622+ ບັນທຶກຊັບສິນທາງປັນຍາໃນທົ່ວ 18 ແຂວງ ແລະ ນະຄອນຫຼວງວຽງຈັນ ເພື່ອສົ່ງເສີມຄວາມໂປ່ງໃສດ້ານຂໍ້ມູນ ແລະ ສະໜັບສະໜູນການຫັນເປັນດິຈິຕອນຂອງວິສາຫະກິດລາວສູ່ສາກົນ. ໜ້າຫຼັກພາສາລາວ: [LaoBiz.com (ພາສາລາວ)](https://www.laobiz.com/lo/index.html).
+Looking for Chinese or Lao documentation? Read **[简体中文版说明 (README.zh-CN.md)](README.zh-CN.md)** or **[ສະບັບພາສາລາວ (README.lo.md)](README.lo.md)**.
