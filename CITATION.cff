@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you reference LaoBiz.com public registry data, documentation, or statistics in research, reporting, or software, please cite it as below."
+type: dataset
+title: "LaoBiz.com — Laos Public Commercial Registry & Intellectual Property Reference"
+authors:
+  - name: "LaoBiz.com Research & Data Team"
+    website: "https://www.laobiz.com/en/about.html"
+url: "https://www.laobiz.com/en/index.html"
+repository-code: "https://github.com/LaoBizCom/about"
+license: CC-BY-4.0
+keywords:
+  - laos
+  - lao-pdr
+  - laos-company-registry
+  - laos-trademark
+  - ebrs
+  - taxris
+  - dip-laos
+  - lsic
+  - open-data
+  - business-registry
+abstract: >-
+  Independent trilingual (English, Chinese, Lao) reference documentation and
+  public lookup index for Lao PDR enterprise registrations (MoIC eBRS/NED,
+  MoF TaxRIS), intellectual property filings (DIP / WIPO Publish OFCO:LA),
+  BNED business licensing formalities, and LSIC industrial classification codes.
